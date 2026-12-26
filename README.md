@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=MOADH%20EL%20KAMEL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybers%C3%A9curit%C3%A9%20%7C%20R%C3%A9seaux%20%7C%20Cloud%20%26%20DevOps&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=700&lines=Technicien+R%C3%A9seaux+%26+Syst%C3%A8mes;S%C3%A9curit%C3%A9+op%C3%A9rationnelle+%7C+Wazuh+%7C+Nessus;Kubernetes+%7C+Prometheus+%7C+Grafana+%C3%80+la+recherche+d%27un+stage+PFE" alt="Typing SVG"/>
 
@@ -99,9 +98,7 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=moadhelkamel-prog&theme=dark&hide_border=true&background=0D1117&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB" alt="Streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=moadhelkamel-prog&theme=react-dark&hide_border=true&bg_color=0d1117&color=2c9cdb&line=2c9cdb&point=ffffff" width="100%" alt="Activity graph"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=moadhelkamel-prog&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=10" alt="Trophies"/>
 
 </div>
 
