@@ -70,9 +70,6 @@ Arabe (natif) · Français · Anglais · Allemand
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=moadhelkamel-prog&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2c9cdb&icon_color=2c9cdb&text_color=c9d1d9" height="160"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=moadhelkamel-prog&layout=compact&hide_border=true&bg_color=0d1117&title_color=2c9cdb&text_color=c9d1d9" height="160"/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%"/>
 
 </div>
