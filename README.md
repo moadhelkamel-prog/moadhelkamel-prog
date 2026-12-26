@@ -1,43 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=MOADH%20EL%20KAMEL&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=R%C3%A9seaux%20%C2%B7%20Syst%C3%A8mes%20%C2%B7%20Cybers%C3%A9curit%C3%A9%20%C2%B7%20Cloud&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=MOADH%20EL%20KAMEL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybers%C3%A9curit%C3%A9%20%7C%20R%C3%A9seaux%20%7C%20Cloud%20%26%20DevOps&descAlignY=58&descSize=18" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Moadh_El_Kamel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moadh-el-kamel)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=700&lines=Technicien+R%C3%A9seaux+%26+Syst%C3%A8mes;S%C3%A9curit%C3%A9+op%C3%A9rationnelle+%7C+Wazuh+%7C+Nessus;Kubernetes+%7C+Prometheus+%7C+Grafana+%C3%80+la+recherche+d%27un+stage+PFE" alt="Typing SVG"/>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moadh-el-kamel)
 [![Email](https://img.shields.io/badge/Email-moadh.elkamel%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moadh.elkamel@gmail.com)
-[![Casablanca](https://img.shields.io/badge/Casablanca-Maroc-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
-
-**À la recherche d'un stage de fin d'études (PFE)**
+![Casablanca](https://img.shields.io/badge/Casablanca-Maroc-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)
+![PFE](https://img.shields.io/badge/Stage_PFE-Disponible-00A651?style=for-the-badge)
 
 </div>
 
 ---
 
-### À propos
+## À propos
 
-Étudiant en **Bachelor Cybersécurité et Technologie Cloud (CSTC)** à l'EST Sidi Bennour — Université Chouaib Doukkali (2026–2027). Je travaille sur l'infrastructure IT, la sécurité opérationnelle et l'observabilité : réseaux, supervision, détection et automatisation.
+Étudiant en **Bachelor Cybersécurité et Technologie Cloud (CSTC)** à l'**EST Sidi Bennour — Université Chouaib Doukkali** (2026–2027). Je construis, je supervise et je sécurise des infrastructures : réseaux, systèmes, détection d'incidents et observabilité.
+
+```mermaid
+flowchart LR
+    A[Infrastructure<br/>Réseaux · Systèmes] --> B[Sécurité<br/>Wazuh · Nessus · pfSense]
+    B --> C[Observabilité<br/>Prometheus · Grafana · Loki]
+    C --> D[Automatisation<br/>Python · Bash · PowerShell]
+```
 
 ---
 
-### Compétences
+## Stack technique
 
 <div align="center">
 
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0f2027?style=flat-square)
-![VLAN](https://img.shields.io/badge/VLAN-0f2027?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-00A9E0?style=flat-square)
-![Nessus](https://img.shields.io/badge/Nessus-00BFB3?style=flat-square)
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+<img src="https://skillicons.dev/icons?i=linux,windows,docker,kubernetes,prometheus,grafana,python,bash,powershell,git,github,vscode&theme=dark&perline=12" alt="Stack"/>
+
+<br/><br/>
+
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0f2027?style=for-the-badge)
+![VLAN](https://img.shields.io/badge/VLAN-203a43?style=for-the-badge)
+![Wazuh](https://img.shields.io/badge/Wazuh-00A9E0?style=for-the-badge)
+![Nessus](https://img.shields.io/badge/Nessus-00BFB3?style=for-the-badge)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware_ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=for-the-badge)
+![Loki](https://img.shields.io/badge/Loki-F46800?style=for-the-badge)
+![Tempo](https://img.shields.io/badge/Tempo-2c5364?style=for-the-badge)
 
 </div>
 
@@ -50,26 +58,59 @@
 
 ---
 
-### Projets
+## Projets
 
-- **[minikube-kubernetes](https://github.com/moadhelkamel-prog/minikube-kubernetes)** — Cluster Kubernetes local (Minikube, VirtualBox, Vagrant, WSL2) : compte rendu, scripts et captures réelles.
-- **OmniPay — Fiabilité et Observabilité** *(projet académique)* — Métriques, logs et traces avec Prometheus, Grafana, Loki et Tempo sur Kubernetes, alerting Telegram.
-- **CyberShield** — Prototype de détection de messages de phishing en darija, français et arabe.
+| Projet | Description | Stack |
+|---|---|---|
+| **[minikube-kubernetes](https://github.com/moadhelkamel-prog/minikube-kubernetes)** | Cluster Kubernetes local : compte rendu, scripts et captures réelles | `Kubernetes` `Docker` `Vagrant` `WSL2` |
+| **OmniPay — Fiabilité et Observabilité** | Projet académique : métriques, logs et traces sur Kubernetes, alerting Telegram | `Prometheus` `Grafana` `Loki` `Tempo` |
+| **CyberShield** | Détection de messages de phishing en darija, français et arabe | `Python` `Machine Learning` |
 
 ---
 
-### Certifications (formations)
+## Certifications (formations)
 
-Cisco Ethical Hacker · Cisco Junior Cybersecurity Analyst · Cisco Cyber Threat Management · Cisco Introduction to Cybersecurity · Cisco Python Essentials 1 · Security Blue Team — Introduction to OSINT
+<div align="center">
 
-### Langues
+![Cisco](https://img.shields.io/badge/Cisco-Ethical_Hacker-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Junior_Cybersecurity_Analyst-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Cyber_Threat_Management-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Python_Essentials_1-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![SBT](https://img.shields.io/badge/Security_Blue_Team-OSINT-0f2027?style=for-the-badge)
 
-Arabe (natif) · Français · Anglais · Allemand
+</div>
+
+## Langues
+
+<div align="center">
+
+![Arabe](https://img.shields.io/badge/Arabe-Natif-00A651?style=flat-square)
+![Français](https://img.shields.io/badge/Fran%C3%A7ais-Professionnel-0055A4?style=flat-square)
+![Anglais](https://img.shields.io/badge/Anglais-Professionnel-012169?style=flat-square)
+![Allemand](https://img.shields.io/badge/Allemand-Professionnel-DD0000?style=flat-square)
+
+</div>
+
+---
+
+## Activité GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=moadhelkamel-prog&theme=dark&hide_border=true&background=0D1117&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB" alt="Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=moadhelkamel-prog&theme=react-dark&hide_border=true&bg_color=0d1117&color=2c9cdb&line=2c9cdb&point=ffffff" width="100%" alt="Activity graph"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=moadhelkamel-prog&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=10" alt="Trophies"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%"/>
+### Construire. Superviser. Sécuriser.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
