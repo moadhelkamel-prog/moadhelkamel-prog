@@ -62,6 +62,7 @@ flowchart LR
 | Projet | Description | Stack |
 |---|---|---|
 | **[AuditCSR](https://github.com/moadhelkamel-prog/auditcsr)** | Plateforme de supervision sécurité : détection sur logs SSH, inventaire réseau avec alertes de changement, audit de durcissement Linux, dashboard web — Python, Docker, CI, 58 tests | `Python` `Docker` `SOC` `Dashboard` |
+| **[DefenderForge](https://github.com/moadhelkamel-prog/defenderforge)** | Lab de détection Microsoft : Entra ID, Sentinel KQL, Sigma, Bicep/Terraform, Azure Policy, SOAR, Detection-as-Code et mutation testing — 215 tests | `Azure` `Sentinel` `KQL` `Entra ID` |
 | **[minikube-kubernetes](https://github.com/moadhelkamel-prog/minikube-kubernetes)** | Cluster Kubernetes local : compte rendu, scripts et captures réelles | `Kubernetes` `Docker` `Vagrant` `WSL2` |
 | **[network-port-scanner-python](https://github.com/moadhelkamel-prog/network-port-scanner-python)** | Scanner de ports TCP : sockets, multithreading, bannières de services, rapport JSON | `Python` `Sockets` `Réseaux` |
 | **[soc-log-analyzer](https://github.com/moadhelkamel-prog/soc-log-analyzer)** | Analyse de logs SSH et détection de brute-force (seuil / fenêtre glissante), rapports JSON/CSV | `Python` `SOC` `Logs` |
