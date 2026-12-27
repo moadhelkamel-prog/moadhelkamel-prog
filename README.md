@@ -62,6 +62,10 @@ flowchart LR
 | Projet | Description | Stack |
 |---|---|---|
 | **[minikube-kubernetes](https://github.com/moadhelkamel-prog/minikube-kubernetes)** | Cluster Kubernetes local : compte rendu, scripts et captures réelles | `Kubernetes` `Docker` `Vagrant` `WSL2` |
+| **[network-port-scanner-python](https://github.com/moadhelkamel-prog/network-port-scanner-python)** | Scanner de ports TCP : sockets, multithreading, bannières de services, rapport JSON | `Python` `Sockets` `Réseaux` |
+| **[soc-log-analyzer](https://github.com/moadhelkamel-prog/soc-log-analyzer)** | Analyse de logs SSH et détection de brute-force (seuil / fenêtre glissante), rapports JSON/CSV | `Python` `SOC` `Logs` |
+| **[subnet-calculator-toolkit](https://github.com/moadhelkamel-prog/subnet-calculator-toolkit)** | Calcul de sous-réseaux IPv4 et découpage VLSM | `Python` `IPv4` `VLSM` |
+| **[linux-hardening-audit](https://github.com/moadhelkamel-prog/linux-hardening-audit)** | Audit de durcissement Linux en lecture seule : SSH, pare-feu, comptes, permissions | `Bash` `Linux` `Hardening` |
 | **OmniPay — Fiabilité et Observabilité** | Projet académique : métriques, logs et traces sur Kubernetes, alerting Telegram | `Prometheus` `Grafana` `Loki` `Tempo` |
 | **CyberShield** | Détection de messages de phishing en darija, français et arabe | `Python` `Machine Learning` |
 
